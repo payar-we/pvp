@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.pvpevento.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["BlockItemMixin"],
+  "client": ["CorazonesMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
